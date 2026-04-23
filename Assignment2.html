@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        .row {
+            display: flex;
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; 
+            margin-right: 20px;
+        }
+
+        .column {
+            flex: 1;
+            padding: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        .contacts {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .contact-item img {
+            width: 30px;
+            height: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="row">
+        <img src="MAWEJJE ELIPHAZ.jpeg" alt="Profile Picture" class="profile-img">
+
+        <div>
+            <h2>MAWEJJE ELIPHAZ</h2>
+            <p>
+                I am a student pursuing Information Technology and Computing.
+                currently in my second year at Kyambogo University. 
+                I enjoy web development, cloud computing, and solving real-world problems using technology.
+            </p>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="column">
+            <h3>Schools</h3>
+            <ol>
+                <li>Kyambogo University, BITC, 2024-2027</li>
+                <li>St Peter's High School, UCE & UACE, 2014-2020</li>
+                <li>Jack & Jill Nursery & Primary School, PLE, 2007-2014</li>
+            </ol>
+        </div>
+
+        <div class="column">
+            <h3>Skills</h3>
+            <ul>
+                <li>HTML & CSS</li>
+                <li>JavaScript</li>
+                <li>AWS Basics</li>
+            </ul>
+
+            <h3>Hobbies</h3>
+            <ul>
+                <li>Coding</li>
+                <li>Football</li>
+                <li>Music</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="row">
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>Activity</th>
+            </tr>
+            <tr>
+                <td>Monday</td>
+                <td>Study</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>Gym</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>Coding Practice</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="row contacts">
+        <div class="contact-item">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+            <span>WhatsApp</span>
+        </div>
+
+        <div class="contact-item">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+            <span>Facebook</span>
+        </div>
+
+        <div class="contact-item">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram">
+            <span>Instagram</span>
+        </div>
+    </div>
+
+</body>
+</html>
